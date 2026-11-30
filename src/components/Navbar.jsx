@@ -106,7 +106,7 @@ export default function Navbar() {
         </nav>
 
         <a href="/#contact" className="btn btn--sm nav-cta" onClick={(e) => handleHash(e, '/#contact')}>
-          Request Wholesale
+          Request wholesale
         </a>
 
         {/* Shown below 860px instead of the inline links. The popover lists the
@@ -131,7 +131,7 @@ export default function Navbar() {
           {links.map((link) => <li key={link.label}>{renderLink(link, 'nav-mobile-link')}</li>)}
         </ul>
         <a href="/#contact" className="btn" onClick={(e) => handleHash(e, '/#contact')}>
-          Request Wholesale
+          Request wholesale
         </a>
       </nav>
     </header>

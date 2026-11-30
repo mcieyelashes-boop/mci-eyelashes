@@ -64,7 +64,7 @@ export const landingPages = [
       {
         heading: 'A first order, step by step',
         list: [
-          'Send an inquiry by email or WhatsApp with the product type, the order size and your country. We reply within 24 hours with the catalogue and price sheet.',
+          'Send an inquiry by email or WhatsApp with the product type, the order size and your country. We reply within 24 hours with the catalogue; once you pick styles, we send their prices.',
           'Ask for samples. Samples on existing catalog styles are free, and you cover the shipping.',
           'Ask for a live video call from the partner workshop floor if you want to see where your lashes are made before you pay.',
           'Place the order at 100 pairs per style, mixing styles as you like.',
@@ -309,7 +309,7 @@ export const landingPages = [
           'Samples: free on existing catalogue styles. You pay the shipping.',
           'Production: 5 working days for a 100-pair order. Ask for the timeline on larger orders.',
           'Shipping: worldwide, listed in our catalogue at 7 to 14 days.',
-          'Replies: within 24 hours by email or WhatsApp, with the catalogue and price sheet.',
+          'Replies: within 24 hours by email or WhatsApp, with the catalogue. Prices follow for the styles you pick.',
           'Verification: a live video call from our partner workshop’s floor before you pay, if you want one.',
         ],
         paragraphs: ['Everything a wholesale buyer usually asks first:'],
@@ -350,7 +350,7 @@ export const landingPages = [
       { q: 'Can I get a sample before ordering wholesale?', a: 'Yes. Samples on existing catalogue styles are free, and you cover the shipping cost.' },
       { q: 'How long does a wholesale order take to produce?', a: 'A 100-pair wholesale order takes 5 working days to produce. Larger orders vary, so ask us for a timeline.' },
       { q: 'Which collection should a salon order first?', a: 'A salon usually starts with natural and wispy Soft Touch styles for everyday clients, plus one volume style for events.' },
-      { q: 'How fast do you reply to a wholesale inquiry?', a: 'We reply within 24 hours by email or WhatsApp, with the catalogue and the wholesale price sheet.' },
+      { q: 'How fast do you reply to a wholesale inquiry?', a: 'We reply within 24 hours by email or WhatsApp, with the catalogue. Once you pick styles, we send their prices.' },
     ],
   },
   {
@@ -831,7 +831,7 @@ export const landingPages = [
     intro: 'Most buyers do not place a wholesale order before they have held the lashes. A sample request is the step before that, and it works best when we know exactly what to send. This page sets out what to include in your request, what a free sample actually covers, and how a sample turns into your first 100-pair order.',
     factSheet: [
       { label: 'Request cost', value: 'Samples free on existing catalog styles, buyer covers shipping' },
-      { label: 'Reply time', value: 'Catalogue and price sheet within 24 hours' },
+      { label: 'Reply time', value: 'Catalogue within 24 hours, prices once you pick styles' },
       { label: 'Collections to choose from', value: 'Soft Touch, 3D Luxe, Faux Mink, Human Hair' },
       { label: 'First order after samples', value: '100 pairs per style, mix & match allowed' },
       { label: 'Production', value: '5 working days for 100-pair orders' },

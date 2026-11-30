@@ -127,7 +127,7 @@ export default function BlogPost() {
 
               {post.faq && (
                 <div style={{ marginTop: 'clamp(48px, 6vw, 72px)' }}>
-                  <h2 className="sub-title">Frequently Asked Questions</h2>
+                  <h2 className="sub-title">Frequently asked questions</h2>
                   <div className="qa-list">
                     {post.faq.map(({ q, a }, i) => (
                       <div key={i} className="qa">
@@ -142,13 +142,13 @@ export default function BlogPost() {
 
             <aside className="article-aside">
               <div className="aside-card">
-                <p className="aside-title">Wholesale Inquiry</p>
+                <p className="aside-title">Wholesale inquiry</p>
                 <h2>Ready to order wholesale?</h2>
-                <p>Get a catalog, pricing sheet, and sample kit. Our team responds within 24 hours.</p>
-                <Link to="/#contact" className="btn">Get Wholesale Pricing</Link>
+                <p>Get the catalogue and free samples of catalogue styles. MCI replies within 24 hours.</p>
+                <Link to="/#contact" className="btn">Get wholesale pricing</Link>
               </div>
 
-              <p className="aside-title">More Guides</p>
+              <p className="aside-title">More guides</p>
               {otherPosts.map((other) => (
                 <Link key={other.slug} to={`/blog/${other.slug}`} className="aside-link">
                   <span>{other.category}</span>

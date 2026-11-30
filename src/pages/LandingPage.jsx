@@ -107,8 +107,8 @@ export default function LandingPage({ slug: slugProp }) {
           <h1 id="content" tabIndex={-1}>{page.h1}</h1>
           <p className="lede">{page.intro}</p>
           <div className="btn-row">
-            <Link to="/#contact" className="btn">Get Wholesale Pricing</Link>
-            <Link to="/catalogue" className="btn-ghost">View Catalogue</Link>
+            <Link to="/#contact" className="btn">Get wholesale pricing</Link>
+            <Link to="/catalogue" className="btn-ghost">View catalogue</Link>
           </div>
         </div>
       </section>
@@ -164,7 +164,7 @@ export default function LandingPage({ slug: slugProp }) {
           </div>
 
           <div style={{ marginTop: 'clamp(48px, 6vw, 72px)' }}>
-            <h2 className="sub-title">Frequently Asked Questions</h2>
+            <h2 className="sub-title">Frequently asked questions</h2>
             <div className="qa-list">
               {page.faq.map(({ q, a }, i) => (
                 <div key={i} className="qa">
@@ -178,9 +178,9 @@ export default function LandingPage({ slug: slugProp }) {
           <div className="cta-block">
             <div>
               <p className="cta-title">Request Catalogue &amp; Wholesale Price</p>
-              <p>Get a catalog, pricing sheet, and sample kit. Our team responds within 24 hours.</p>
+              <p>Get the catalogue and free samples of catalogue styles. MCI replies within 24 hours.</p>
             </div>
-            <Link to="/#contact" className="btn">Get Wholesale Pricing</Link>
+            <Link to="/#contact" className="btn">Get wholesale pricing</Link>
           </div>
         </div>
       </section>

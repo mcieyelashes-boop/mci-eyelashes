@@ -8,12 +8,12 @@
 // November 2026: the owner confirmed the 100-pair minimum covers private label
 // and custom packaging too. Packaging lead times are still unconfirmed.
 const services = [
-  { id: '01', name: 'Bulk Wholesale', tag: 'Ready to Ship', desc: 'Order from 230+ styles across 4 collections. Mix and match styles to reach the 100-pair minimum.', highlights: ['230+ styles', 'MOQ 100 pairs', '5-day production'], featured: true },
-  { id: '02', name: 'Sample Program', tag: 'Try First', desc: 'Test quality before committing to bulk. Free samples on existing catalog styles. You cover shipping only.', highlights: ['Free catalog samples', 'You cover shipping', 'All collections'] },
-  { id: '03', name: 'Private Label', tag: 'Your Brand', desc: 'Your brand on our premium lashes, custom labels, inserts, and packaging. Full artwork support included.', highlights: ['Custom branding', 'MOQ 100 pairs', 'Artwork support'] },
-  { id: '04', name: 'OEM Production', tag: 'Custom', desc: 'Bring your own lash design or work with our team to engineer entirely new styles, materials, and specifications.', highlights: ['Custom designs', 'Material sourcing', 'Prototype samples'] },
-  { id: '05', name: 'Custom Packaging', tag: 'Brand Ready', desc: 'Full packaging design service for branded boxes, trays, inserts, and gift sets. Minimum 100 pairs. Contact us for lead time.', highlights: ['Box and insert design', 'MOQ 100 pairs', 'Gift set options'] },
-  { id: '06', name: 'Express Production', tag: 'Fast Track', desc: 'Need it sooner than 5 days? Contact us with your order size and deadline and we will confirm what is possible.', highlights: ['Contact us for timeline', 'Priority slot', 'QC inspection'] },
+  { id: '01', name: 'Bulk Wholesale', tag: 'Ready to ship', desc: 'Order from 230+ styles across 4 collections. Mix and match styles to reach the 100-pair minimum.', highlights: ['230+ styles', 'MOQ 100 pairs', '5-day production'], featured: true },
+  { id: '02', name: 'Sample Program', tag: 'Try first', desc: 'Test quality before committing to bulk. Free samples on existing catalog styles. You cover shipping only.', highlights: ['Free catalog samples', 'You cover shipping', 'All collections'] },
+  { id: '03', name: 'Private Label', tag: 'Your brand', desc: 'Your brand on our premium lashes, custom labels, inserts, and packaging. Full artwork support included.', highlights: ['Custom branding', 'MOQ 100 pairs', 'Artwork support'] },
+  { id: '04', name: 'OEM Production', tag: 'Custom', desc: 'Bring your own lash design or work with MCI and its partner workshops to develop new styles, materials, and specifications.', highlights: ['Custom designs', 'Material sourcing', 'Prototype samples'] },
+  { id: '05', name: 'Custom Packaging', tag: 'Brand ready', desc: 'Full packaging design service for branded boxes, trays, inserts, and gift sets. Minimum 100 pairs. Contact us for lead time.', highlights: ['Box and insert design', 'MOQ 100 pairs', 'Gift set options'] },
+  { id: '06', name: 'Express Production', tag: 'Fast track', desc: 'Need it sooner than 5 days? Contact us with your order size and deadline and we will confirm what is possible.', highlights: ['Contact us for timeline', 'Priority slot', 'QC inspection'] },
 ]
 
 export default function Services() {
@@ -22,8 +22,8 @@ export default function Services() {
       <div className="container">
         <header className="section-head">
           <div>
-            <p className="eyebrow">What We Do</p>
-            <h2 className="title">Everything Your <em>Lash Brand Needs</em></h2>
+            <p className="eyebrow">What we do</p>
+            <h2 className="title">Six ways to order</h2>
           </div>
           <p className="lede">
             From ready-to-ship wholesale styles to full private-label programs, MCI supports every stage from first sample to repeat production.
@@ -35,7 +35,7 @@ export default function Services() {
             <li key={s.name} className={`service${s.featured ? ' service--featured' : ''}`}>
               <span className="service-num">{s.id}</span>
               <div className="service-name-cell">
-                {s.featured && <span className="service-flag">Start Here</span>}
+                {s.featured && <span className="service-flag">Start here</span>}
                 <h3 className="service-name">{s.name}</h3>
                 <span className="service-tag">{s.tag}</span>
               </div>
@@ -43,7 +43,7 @@ export default function Services() {
               <ul className="service-points" role="list">
                 {s.highlights.map((h) => <li key={h}>{h}</li>)}
               </ul>
-              <a href="#contact" className="arrow-link">Get Quote<span className="visually-hidden"> for {s.name}</span></a>
+              <a href="#contact" className="arrow-link">Get a quote<span className="visually-hidden"> for {s.name}</span></a>
             </li>
           ))}
         </ul>

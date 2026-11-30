@@ -15,19 +15,19 @@
 
 const proofs = [
   {
-    title: 'See Where It Is Made',
+    title: 'See where it is made',
     desc: 'Book a live video call from the partner workshop floor in Purbalingga, Indonesia, and watch lashes being made.',
   },
   {
-    title: 'Test Before You Buy',
+    title: 'Test before you buy',
     desc: 'Samples of any existing catalog style are free. You only cover the shipping.',
   },
   {
-    title: 'Start Small',
+    title: 'Start small',
     desc: 'Minimum order is 100 pairs per style, and you can mix and match styles to reach it.',
   },
   {
-    title: 'Know Your Timeline',
+    title: 'Know your timeline',
     desc: 'A 100-pair order goes into production and ships in 5 working days.',
   },
 ]
@@ -38,8 +38,8 @@ export default function FactoryProof() {
       <div className="container">
         <header className="section-head">
           <div>
-            <p className="eyebrow">Before You Order</p>
-            <h2 className="title">Check Us Before You <em>Commit</em></h2>
+            <p className="eyebrow">Before you order</p>
+            <h2 className="title">Check us before you commit</h2>
           </div>
           <p className="lede">
             Our lashes are made by partner workshops in Purbalingga that we manage. Here is how to check us yourself, before you spend anything.

@@ -64,14 +64,14 @@ export const blogPosts = [
 - Premium mink usually supports a higher shelf price than silk, so check whether your customers will pay for that difference
 - Custom packaging under your own brand lets you price for the brand, not only the product
 
-We send a full catalog and price sheet after your inquiry, so you can work the numbers on your own styles. For how this plays out across the materials we supply, including Faux Mink and Human Hair, see our [eyelash material margin guide](/blog/which-eyelash-material-has-best-margin).`,
+We send the catalogue after your inquiry, then prices for the styles you pick, so you can work the numbers on your own styles. For how this plays out across the materials we supply, including Faux Mink and Human Hair, see our [eyelash material margin guide](/blog/which-eyelash-material-has-best-margin).`,
       },
       {
         heading: 'How to Order Wholesale from MCI Eyelashes',
         body: `MCI Eyelashes supplies mink and silk lashes to salons, distributors, and beauty brands worldwide. Our wholesale process:
 
 1. **Submit an inquiry** via our contact form or email denis@mci-eyelashes.com
-2. **Receive a catalog and pricing sheet** within 24 hours
+2. **Receive the catalogue** within 24 hours, then prices for the styles you pick
 3. **Request samples**: samples on existing catalog styles are free, and you cover shipping
 4. **Place your first order**: MOQ is 100 pairs per style, mix and match allowed
 5. **Receive your order**: 5 working days production on 100-pair orders
@@ -264,7 +264,7 @@ Your brand name, logo, colors and product names go on the packaging, so decide t
 - Packaging: a simple box costs less than an elaborate one
 - How much is new: a design developed from scratch costs more than an existing catalog style
 
-Contact denis@mci-eyelashes.com for a private label price sheet tailored to your requirements.`,
+Contact denis@mci-eyelashes.com with the styles you want under your label, and you get prices for those styles.`,
       },
       {
         heading: 'How Long Does Private Label Take?',
@@ -373,7 +373,7 @@ Replace the example with the real figures from your quotes. Then subtract what i
 
 MCI Eyelashes is based in Purbalingga, Indonesia, and works with partner workshops there. We welcome live video calls from the partner workshop floor, just ask before you order.
 
-For our own terms, see [wholesale eyelashes](/wholesale-eyelashes), or ask for the price sheet through the [catalogue and sample request](/eyelash-samples-catalogue-request) page. If you are pricing a brand of your own, [how to start a lash business](/blog/how-to-start-lash-business) covers the steps around it.`,
+For our own terms, see [wholesale eyelashes](/wholesale-eyelashes), or pick styles and ask for their prices through the [catalogue and sample request](/eyelash-samples-catalogue-request) page. If you are pricing a brand of your own, [how to start a lash business](/blog/how-to-start-lash-business) covers the steps around it.`,
       },
     ],
     faq: [

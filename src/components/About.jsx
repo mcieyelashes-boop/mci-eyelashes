@@ -26,7 +26,7 @@ export default function About() {
 
           <div className="about-copy">
             <p className="eyebrow">About MCI · Est. 2019</p>
-            <h2 className="title">Made In <em>Purbalingga</em></h2>
+            <h2 className="title">Made in Purbalingga</h2>
             <p className="lede">
               MCI Eyelashes helps salons, distributors, and founders build lash products that feel premium from first sample to final packaging.
             </p>

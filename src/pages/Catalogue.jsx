@@ -11,7 +11,7 @@ const collections = [
     key: 'soft',
     name: 'Soft Touch Lashes',
     tagline: 'Natural · Wispy · Volume · Tappered',
-    badge: 'Everyday Wear',
+    badge: 'Everyday wear',
     heritage: 'Seven Series',
     material: 'Korean Synthetic / Human Hair',
     moq: '100 pairs',
@@ -85,8 +85,8 @@ const collections = [
     key: 'faux',
     name: 'Faux Mink - Protein Silk',
     tagline: 'Cruelty Free · Ultra-Soft',
-    badge: 'Cruelty Free',
-    heritage: 'Ethical Luxury',
+    badge: 'Cruelty free',
+    heritage: 'Ethical luxury',
     material: 'Protein Silk Fiber',
     moq: '100 pairs',
     desc: 'The look and feel of genuine mink without animal products. Protein silk technology delivers ultra-soft, lightweight drape. Ideal for vegan salons and premium retail.',
@@ -123,7 +123,7 @@ const collections = [
     name: 'Classic - Human Hair',
     tagline: '100% Sterilized · Most Natural',
     badge: 'Ultra Natural',
-    heritage: 'Premium Grade',
+    heritage: 'Premium grade',
     material: '100% Sterilized Human Hair',
     moq: '100 pairs',
     desc: 'For the absolute most natural look. 100% sterilized human hair that blends seamlessly.',
@@ -277,8 +277,8 @@ export default function Catalogue() {
     <main className="cat-page">
       <section className="page-hero">
         <div className="container">
-          <p className="eyebrow">Wholesale Catalogue 2026</p>
-          <h1 id="content" tabIndex={-1}>Product <em>Catalogue</em></h1>
+          <p className="eyebrow">Wholesale catalogue 2026</p>
+          <h1 id="content" tabIndex={-1}>Product catalogue</h1>
           <p className="lede">
             {totalStyles} styles across {collections.length} professional collections.<br />
             MOQ 100 pairs per style, private label included · Worldwide shipping 7-14 days.
@@ -298,7 +298,7 @@ export default function Catalogue() {
             <div><span>{collections.length}</span>Collections</div>
             <div><span>{totalStyles}</span>Styles</div>
             <div><span>100</span>Min. Order</div>
-            <div><span>24h</span>Quote Reply</div>
+            <div><span>24h</span>Quote reply</div>
           </div>
         </div>
       </section>
@@ -323,8 +323,8 @@ export default function Catalogue() {
       <section className="section section--alt">
         <div className="container">
           <header className="section-head section-head--stack">
-            <p className="eyebrow">Wholesale Pricing</p>
-            <h2 className="title">Volume <em>Tiers</em></h2>
+            <p className="eyebrow">Wholesale pricing</p>
+            <h2 className="title">Order sizes</h2>
           </header>
           <div className="tier-grid">
             {tiers.map(t => (
@@ -347,7 +347,7 @@ export default function Catalogue() {
 
       <section className="section cat-final">
         <div className="container container--narrow">
-          <h2 className="display">Ready to <em>Order?</em></h2>
+          <h2 className="display">Ready to order</h2>
           <p className="lede">Send us your selection and estimated quantity. We'll reply with a full quotation within 24 hours.</p>
           <div className="btn-row">
             <a

@@ -167,11 +167,11 @@ export default function Contact() {
       <div className="container">
         <header className="section-head">
           <div>
-            <p className="eyebrow">Get In Touch</p>
-            <h2 className="title">Start Your <em>Wholesale</em> Partnership</h2>
+            <p className="eyebrow">Get in touch</p>
+            <h2 className="title">Start a wholesale order</h2>
           </div>
           <p className="lede">
-            Our team responds within 24 hours with a full product catalog, wholesale price sheet, and MOQ details tailored to your requirements.
+            MCI replies within 24 hours with the catalogue and MOQ details. Pick your styles and you get their prices.
           </p>
         </header>
 
@@ -208,10 +208,10 @@ export default function Contact() {
             <p ref={announcerRef} className="visually-hidden" aria-live="polite" />
             {sent ? (
               <div className="form-state" role="status">
-                <h3>Inquiry Sent</h3>
-                <p>Thank you. Our team will respond within 24 hours with your personalized wholesale package.</p>
+                <h3>Inquiry sent</h3>
+                <p>Thank you. MCI will reply within 24 hours with the catalogue and next steps.</p>
                 <p className="form-state-mail">denis@mci-eyelashes.com</p>
-                <button type="button" className="btn-ghost" onClick={handleReset}>Send Another Inquiry</button>
+                <button type="button" className="btn-ghost" onClick={handleReset}>Send another inquiry</button>
               </div>
             ) : (
               <form ref={formRef} onSubmit={handleSubmit} aria-label="Wholesale inquiry">
@@ -276,7 +276,7 @@ export default function Contact() {
                 )}
 
                 <button type="submit" className="btn btn-submit" disabled={loading}>
-                  {loading ? <><span className="btn-submit-spinner" aria-hidden="true" /><span className="visually-hidden">Sending</span></> : 'Send Inquiry'}
+                  {loading ? <><span className="btn-submit-spinner" aria-hidden="true" /><span className="visually-hidden">Sending</span></> : 'Send inquiry'}
                 </button>
 
                 <p className="form-privacy">

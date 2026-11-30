@@ -38,7 +38,7 @@ export default function Hero() {
             <div>
               <p className="eyebrow">Purbalingga, Indonesia</p>
               <h1 id="content" tabIndex={-1}>
-                Eyelashes Made in Purbalingga, Indonesia
+                Eyelashes made in Purbalingga, Indonesia
                 <em>Wholesale, OEM &amp; Private Label</em>
               </h1>
             </div>
@@ -47,8 +47,8 @@ export default function Hero() {
                 For salons, distributors, and private-label founders. Pick a style, request a free sample, and order with one contact from sample to shipment.
               </p>
               <div className="btn-row">
-                <a href="#contact" className="btn">Request Wholesale Pricing</a>
-                <Link to="/catalogue" className="btn-ghost">View Catalogue</Link>
+                <a href="#contact" className="btn">Request wholesale pricing</a>
+                <Link to="/catalogue" className="btn-ghost">View catalogue</Link>
               </div>
             </div>
           </div>

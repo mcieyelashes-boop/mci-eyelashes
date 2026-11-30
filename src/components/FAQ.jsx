@@ -43,10 +43,10 @@ export default function FAQ() {
       <div className="container">
         <div className="faq-grid">
           <header className="faq-head">
-            <p className="eyebrow">Common Questions</p>
-            <h2 className="title">Wholesale <em>FAQ</em></h2>
+            <p className="eyebrow">Common questions</p>
+            <h2 className="title">Wholesale questions</h2>
             <p className="lede">Everything you need to know before placing your first order.</p>
-            <a href="mailto:denis@mci-eyelashes.com" className="arrow-link">Ask a Question</a>
+            <a href="mailto:denis@mci-eyelashes.com" className="arrow-link">Ask a question</a>
           </header>
 
           <div className="faq-list">

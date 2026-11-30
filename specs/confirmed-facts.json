@@ -1,12 +1,13 @@
 {
-  "note": "Literal phrases the owner has confirmed (they appear in src/pages/Catalogue.jsx or were confirmed in chat). The content gate lets these through its number and claim checks. Add a phrase here only after the owner confirms it. November 2026: the owner withdrew the \"50 years\" claim. Do not bring it back. Same for \"bestseller\", \"most popular\" and \"high demand\": there are no sales yet to base them on. Also withdrawn: \"meets international cosmetic safety standards\" (no test report on file) and the \"World-Class\" slogan. November 2026, owner: established 2019. MCI is one person with no office or factory of its own; the lashes are made by partner workshops in Purbalingga that MCI manages, and a live video call from the partner workshop floor can be arranged. Never describe MCI as a factory, as factory direct, as producing in-house or on its own floor, or as \"not a trading company\".",
+  "note": "Literal phrases the owner has confirmed (they appear in src/pages/Catalogue.jsx or were confirmed in chat). The content gate lets these through its number and claim checks. Add a phrase here only after the owner confirms it. November 2026: the owner withdrew the \"50 years\" claim. Do not bring it back. Same for \"bestseller\", \"most popular\" and \"high demand\": there are no sales yet to base them on. Also withdrawn: \"meets international cosmetic safety standards\" (no test report on file) and the \"World-Class\" slogan. November 2026, owner: established 2019. MCI is one person with no office or factory of its own; the lashes are made by partner workshops in Purbalingga that MCI manages, and a live video call from the partner workshop floor can be arranged. Never describe MCI as a factory, as factory direct, as producing in-house or on its own floor, or as \"not a trading company\". November 2026, owner: replies to every inquiry within 24 hours. Prices are sent per style after the buyer picks styles; there is no general price sheet.",
   "allowedPhrases": [
-    "100%",
     "100 pairs",
-    "5 working days",
+    "100%",
     "20-25 times",
+    "24 hours",
+    "5 working days",
+    "500 units",
     "7-14 business days",
-    "7-14 days",
-    "500 units"
+    "7-14 days"
   ]
 }
