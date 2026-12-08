@@ -13,8 +13,8 @@ Fakta yang boleh dipakai:
 - Sampel gratis untuk style katalog, pembeli bayar ongkir.
 - Harga dikirim setelah pembeli memilih style.
 - Bisa video call langsung dari lantai produksi workshop partner.
-- Katalog: https://www.mci-eyelashes.com/MCI-Eyelashes-Catalogue-2026-v5.pdf
-- WhatsApp +62 812-3237-8987, email denis@mci-eyelashes.com
+- Katalog: https://www.mci-eyelashes.com/MCI-Eyelashes-Catalogue-2026-v6.pdf
+- WhatsApp +62 851-2803-5359, email denis@mci-eyelashes.com
 
 ## Siapa yang dihubungi
 
@@ -92,13 +92,13 @@ mereka; pesan yang jelas dikirim massal hampir pasti diabaikan.
 > - A live video call from the workshop floor, so you can see the lashes being made
 >
 > Catalogue (234 styles across Soft Touch, 3D Luxe, Faux Mink and Human Hair):
-> https://www.mci-eyelashes.com/MCI-Eyelashes-Catalogue-2026-v5.pdf
+> https://www.mci-eyelashes.com/MCI-Eyelashes-Catalogue-2026-v6.pdf
 >
 > Pick the styles you'd like to try and I'll send prices and arrange samples.
 >
 > [your name]
 > MCI Eyelashes
-> WhatsApp +62 812-3237-8987
+> WhatsApp +62 851-2803-5359
 
 ## 3. Follow-up (sekali, 4 sampai 5 hari kemudian)
 

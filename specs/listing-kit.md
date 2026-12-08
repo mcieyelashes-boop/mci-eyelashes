@@ -39,7 +39,7 @@ So in every listing:
 |---|---|
 | Business name | MCI Eyelashes |
 | Location | Purbalingga, Central Java, Indonesia |
-| Phone / WhatsApp | +62 812-3237-8987 |
+| Phone / WhatsApp | +62 851-2803-5359 |
 | Email | denis@mci-eyelashes.com |
 | Website | https://www.mci-eyelashes.com |
 | Instagram | https://www.instagram.com/mci.eyelashes |

@@ -77,7 +77,7 @@ Key facts:
 - Private label: custom curl, length, material and packaging.
 - Production: partner workshops in Purbalingga managed by MCI. MCI does not own a factory.
 - Verification: live video call from the partner workshop floor on request.
-- Contact: denis@mci-eyelashes.com, WhatsApp +62 812-3237-8987.
+- Contact: denis@mci-eyelashes.com, WhatsApp +62 851-2803-5359.
 
 ## Production and services
 ${landingPages.map((p) => `- [${p.h1}](${BASE_URL}/${p.slug}): ${p.metaDescription}`).join('\n')}

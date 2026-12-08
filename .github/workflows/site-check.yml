@@ -25,7 +25,7 @@ jobs:
           get() { curl -sS --retry 2 --retry-delay 20 --max-time 30 -o page.html -w '%{http_code} %{redirect_url}' "$1"; }
 
           # Pages answer 200 and are the real site.
-          for path in / /catalogue /blog /private-label-eyelashes /sitemap.xml /robots.txt /MCI-Eyelashes-Catalogue-2026-v5.pdf; do
+          for path in / /catalogue /blog /private-label-eyelashes /sitemap.xml /robots.txt /MCI-Eyelashes-Catalogue-2026-v6.pdf; do
             read -r code _ <<<"$(get "https://www.mci-eyelashes.com$path")"
             echo "$code  $path"
             [ "$code" = 200 ] || bad "$path answered $code instead of 200"

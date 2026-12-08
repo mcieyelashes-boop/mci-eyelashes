@@ -90,7 +90,7 @@ const tiers = [
 
 const details = [
   { label: 'Email',     value: 'denis@mci-eyelashes.com', href: 'mailto:denis@mci-eyelashes.com' },
-  { label: 'WhatsApp',  value: '+62 812-3237-8987',       href: 'https://wa.me/6281232378987' },
+  { label: 'WhatsApp',  value: '+62 851-2803-5359',       href: 'https://wa.me/6285128035359' },
   { label: 'Location',  value: 'Purbalingga, Indonesia' },
   { label: 'Response',  value: 'Within 24 hours' },
 ]
@@ -158,7 +158,7 @@ export default function Contact() {
   const mailHref = `mailto:denis@mci-eyelashes.com?subject=${encodeURIComponent('Wholesale inquiry')}&body=${encodeURIComponent(
     `Hello MCI Eyelashes,\n\nProduct type:\nOrder size:\nCountry:\n\n[page: ${page}]`
   )}`
-  const waHref = `https://wa.me/6281232378987?text=${encodeURIComponent(
+  const waHref = `https://wa.me/6285128035359?text=${encodeURIComponent(
     `Hello MCI Eyelashes! I'm interested in wholesale eyelash products. Could you send me your catalog and pricing? [ref: ${page}]`
   )}`
 

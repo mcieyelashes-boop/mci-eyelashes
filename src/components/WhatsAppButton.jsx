@@ -20,7 +20,7 @@ export default function WhatsAppButton() {
   const msg  = encodeURIComponent(
     `Hello MCI Eyelashes! I'm interested in wholesale eyelash products. Could you send me your catalog and pricing? [ref: ${pageRef(pathname)}]`
   )
-  const href = `https://wa.me/6281232378987?text=${msg}`
+  const href = `https://wa.me/6285128035359?text=${msg}`
 
   return (
     <div className="whatsapp-wrap" data-visible={visible}>
