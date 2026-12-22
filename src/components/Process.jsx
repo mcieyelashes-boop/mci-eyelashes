@@ -12,7 +12,7 @@ const steps = [
   {
     number: '03',
     title: 'Production',
-    description: 'Approved styles move into production at our partner workshops, with batch checks for curl consistency, fiber placement, hygiene, and packaging finish.',
+    description: 'Approved styles move into production at our factory and partner workshops, with batch checks for curl consistency, fiber placement, hygiene, and packaging finish.',
   },
   {
     number: '04',

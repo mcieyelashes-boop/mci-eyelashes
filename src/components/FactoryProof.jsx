@@ -4,10 +4,10 @@
 // proof here until the owner supplies real, attributable customer quotes.
 //
 // Confirmed and safe to state:
-//   • Lashes are made by partner workshops in Purbalingga that MCI manages.
-//     MCI has no factory of its own: never say 'factory', 'own floor' or
-//     'not a trading company' about MCI.
-//   • Live video call from the partner workshop floor available on request
+//   • Lashes are made in MCI's own factory in Purbalingga, together with
+//     partner workshops (owner, 12 December 2026). No factory size, staff
+//     count or capacity is confirmed: never state one.
+//   • Live video call from the factory floor available on request
 //   • Free samples on existing catalog styles; buyer covers shipping
 //   • MOQ 100 pairs per style, mix and match allowed
 //   • 5 working days production on 100-pair orders
@@ -16,7 +16,7 @@
 const proofs = [
   {
     title: 'See where it is made',
-    desc: 'Book a live video call from the partner workshop floor in Purbalingga, Indonesia, and watch lashes being made.',
+    desc: 'Book a live video call from the factory floor in Purbalingga, Indonesia, and watch lashes being made.',
   },
   {
     title: 'Test before you buy',
@@ -42,7 +42,7 @@ export default function FactoryProof() {
             <h2 className="title">Check us before you commit</h2>
           </div>
           <p className="lede">
-            Our lashes are made by partner workshops in Purbalingga that we manage. Here is how to check us yourself, before you spend anything.
+            Our lashes are made in our own factory in Purbalingga, together with partner workshops. Here is how to check us yourself, before you spend anything.
           </p>
         </header>
 

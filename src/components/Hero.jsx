@@ -1,15 +1,15 @@
 import { Link } from 'react-router-dom'
 
-// The four terms the owner has confirmed. MCI does not own a factory: the
-// lashes are made by partner workshops in Purbalingga that MCI manages (owner,
-// November 2026). Never write 'factory direct', 'own floor' or 'in-house'.
+// The four terms the owner has confirmed. Production (owner, 12 December 2026):
+// MCI's own factory in Purbalingga, together with partner workshops. No factory
+// size, staff count or capacity has been confirmed, so never state one.
 // The four terms: They are stated here once, in full,
 // so the sections below do not have to keep repeating them.
 const terms = [
   { term: 'Minimum order', value: '100 pairs', note: 'Per style. Mix and match styles to reach it.' },
   { term: 'Production',    value: '5 working days', note: 'On a 100-pair order.' },
   { term: 'Samples',       value: 'Free', note: 'On existing catalog styles. You cover shipping.' },
-  { term: 'Made in',       value: 'Purbalingga', note: 'By partner workshops in Central Java, Indonesia, that we manage.' },
+  { term: 'Made in',       value: 'Purbalingga', note: 'In our own factory in Central Java, Indonesia, with partner workshops.' },
 ]
 
 export default function Hero() {
@@ -38,7 +38,7 @@ export default function Hero() {
             <div>
               <p className="eyebrow">Purbalingga, Indonesia</p>
               <h1 id="content" tabIndex={-1}>
-                Eyelashes made in Purbalingga, Indonesia
+                Eyelash manufacturer in Purbalingga, Indonesia
                 <em>Wholesale, OEM &amp; Private Label</em>
               </h1>
             </div>

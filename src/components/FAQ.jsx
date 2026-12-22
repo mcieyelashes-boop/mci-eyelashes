@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     q: 'Where are your lashes made?',
-    a: 'In Purbalingga, Indonesia, by partner workshops that we manage. You deal with one contact at MCI from sample to shipment, and you can ask for a live video call from the partner workshop floor before you order.',
+    a: 'In our own factory in Purbalingga, Indonesia, together with partner workshops. You deal with one contact at MCI from sample to shipment, and you can ask for a live video call from the factory floor before you order.',
   },
   {
     q: 'Do you offer private label or custom packaging?',

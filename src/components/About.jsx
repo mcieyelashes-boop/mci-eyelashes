@@ -31,7 +31,7 @@ export default function About() {
               MCI Eyelashes helps salons, distributors, and founders build lash products that feel premium from first sample to final packaging.
             </p>
             <p className="lede">
-              Our lashes are made by partner workshops in Purbalingga, Indonesia, that we manage. You get one contact from first sample to shipment, OEM flexibility, and the option of a video call from the workshop floor.
+              Our lashes are made in our own factory in Purbalingga, Indonesia, together with partner workshops. You get one contact from first sample to shipment, OEM flexibility, and the option of a video call from the factory floor.
             </p>
 
             <dl className="materials">
