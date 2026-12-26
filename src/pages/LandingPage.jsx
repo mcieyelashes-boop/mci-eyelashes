@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { landingPages } from '../data/landingPages'
-import { photoAlt, photoSrcSet, photosFor, productSchema } from '../data/productPhotos'
+import { photoAlt, photoSrcSet, photosFor } from '../data/productPhotos'
 import { setMeta, HOME_META } from '../utils/setMeta'
 import NotFound from './NotFound'
 
@@ -53,11 +53,9 @@ export default function LandingPage({ slug: slugProp }) {
       const script = document.createElement('script')
       script.id = 'landing-ld'
       script.type = 'application/ld+json'
-      const product = productSchema(page.slug, url, BASE_URL)
       script.text = JSON.stringify({
         '@context': 'https://schema.org',
         '@graph': [
-          ...(product ? [product] : []),
           {
             '@type': 'WebPage',
             '@id': url,

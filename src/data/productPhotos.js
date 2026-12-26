@@ -203,7 +203,7 @@ const MIXED = [{code:'IBC 1044',collection:'Soft Touch Lashes',src:'/products/ib
   {code:'IBC 6020',collection:'3D Luxe Lashes',src:'/products/ibc-6020.webp',width:738,height:288}]
 
 // Which photos each landing page shows. Collection pages show their own
-// collection and describe it as a Product; general pages show one style from
+// collection; general pages show one style from
 // each collection.
 const BY_SLUG = {
   'soft-touch-lashes-wholesale': COLLECTIONS.soft,
@@ -234,23 +234,6 @@ export const photoSrcSet = (p) => `${p.src.replace(/\.webp$/, '-400.webp')} 400w
 
 /** Alt text that says what the photo shows. */
 export const photoAlt = (p) => `${p.code} strip lashes from the ${p.collection} collection, on a white background`
-
-/** schema.org Product for a collection page, or null for any other page. */
-export function productSchema(slug, pageUrl, baseUrl) {
-  const c = BY_SLUG[slug]
-  if (!c) return null
-  return {
-    '@type': 'Product',
-    '@id': `${pageUrl}#product`,
-    name: c.name,
-    category: 'False eyelashes',
-    material: c.material,
-    image: c.photos.map((p) => `${baseUrl}${p.src}`),
-    brand: { '@type': 'Brand', name: 'MCI Eyelashes' },
-    manufacturer: { '@type': 'Organization', name: 'MCI Eyelashes', url: baseUrl },
-    countryOfOrigin: 'ID',
-  }
-}
 
 /** Photos per collection, for the home page and the catalogue. */
 export const collectionPhotos = {

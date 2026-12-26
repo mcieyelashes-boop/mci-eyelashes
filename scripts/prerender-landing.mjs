@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 import { landingPages } from '../src/data/landingPages.js'
-import { photoAlt, photosFor, productSchema } from '../src/data/productPhotos.js'
+import { photoAlt, photosFor } from '../src/data/productPhotos.js'
 import { BASE_URL, escapeHtml, getAssetTags, renderPage } from './prerender-shared.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -17,12 +17,10 @@ const distIndexHtml = readFileSync(join(DIST, 'index.html'), 'utf-8')
 const assetTags = getAssetTags(distIndexHtml)
 
 function jsonLd(page, url) {
-  const product = productSchema(page.slug, url, BASE_URL)
   return [
     {
       '@context': 'https://schema.org',
       '@graph': [
-        ...(product ? [product] : []),
         {
           '@type': 'WebPage',
           '@id': url,

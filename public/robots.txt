@@ -41,9 +41,9 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# Common Crawl (training data only — blocked to prevent scraping without citation)
+# Common Crawl (feeds AI model training, so models can know the company)
 User-agent: CCBot
-Disallow: /
+Allow: /
 
 # Sitemap location
 Sitemap: https://www.mci-eyelashes.com/sitemap.xml
