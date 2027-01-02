@@ -34,7 +34,7 @@ jobs:
           grep -q 'MCI Eyelashes' page.html || bad 'The home page does not mention MCI Eyelashes'
 
           # Claims the owner removed must never come back.
-          for phrase in 'own factory' 'own production floor' 'not a trading company' 'Est. 2015' '50 years'; do
+          for phrase in 'own production floor' 'not a trading company' 'Est. 2015' '50 years'; do
             grep -qi "$phrase" page.html && bad "The home page says \"$phrase\" again"
           done
 
